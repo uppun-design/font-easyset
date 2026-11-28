@@ -7,7 +7,9 @@
 설치부터 미리보기, 라이선스 정리와 백업까지.<br>
 내 컴퓨터의 폰트를 한곳에서 관리하세요.
 
-**[최신 버전 다운로드](https://github.com/uppun-design/font-easyset/releases/latest)** · [업데이트 내역](https://github.com/uppun-design/font-easyset/releases) · [문제 제보·기능 제안](https://github.com/uppun-design/font-easyset/issues)
+**[Windows 설치 파일 받기 (.exe)][download-windows]**　 |　 **[Mac 설치 파일 받기 (.dmg)][download-mac]**
+
+[최신 릴리스·업데이트 내역](https://github.com/uppun-design/font-easyset/releases/latest) · [문제 제보·기능 제안](https://github.com/uppun-design/font-easyset/issues)
 
 <sub>Windows · macOS / Intel & Apple Silicon · 한국어 · English · 日本語</sub>
 
@@ -31,12 +33,12 @@
 
 ## 시작하기
 
-**[다운로드 페이지 열기 →](https://github.com/uppun-design/font-easyset/releases/latest)**
+**위의 설치 파일 다운로드 링크를 이용하세요.** GitHub의 `Code → Download ZIP`이나 `Source code`는 저장소 파일을 받는 기능입니다. 앱 설치에는 아래 EXE 또는 DMG를 선택하세요.
 
 | 운영체제 | 선택할 파일 | 설치 방법 |
 | :--- | :--- | :--- |
-| **Windows · x64** | `FontEasySet-Setup-…-x64.exe` | 설치 파일을 실행하고 안내에 따라 설치합니다. |
-| **macOS · Intel / Apple Silicon 공용** | `FontEasySet-…-universal.dmg` | DMG를 열고 앱을 응용 프로그램 폴더로 옮깁니다. |
+| **Windows · x64** | [설치 파일 받기 (.exe)][download-windows] | 설치 파일을 실행하고 안내에 따라 설치합니다. |
+| **macOS · Intel / Apple Silicon 공용** | [설치 파일 받기 (.dmg)][download-mac] | DMG를 열고 앱을 응용 프로그램 폴더로 옮깁니다. |
 
 > **현재 배포 상태**
 >
@@ -92,3 +94,6 @@ Mac의 앱 내 업데이트 설치는 Apple 서명·공증을 연결한 버전�
 <sub>이 저장소는 폰트이지셋의 다운로드·업데이트 배포 공간입니다.<br>
 앱 소스는 비공개로 관리하며, 배포 파일에 사용자의 폰트·등록 정보·AI 키를 포함하지 않습니다.</sub>
 </div>
+
+[download-windows]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.0/FontEasySet-Setup-0.2.0-x64.exe
+[download-mac]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.0/FontEasySet-0.2.0-universal.dmg

@@ -33,6 +33,10 @@
 
 ## 시작하기
 
+첫 실행에는 3페이지 시작 가이드가 표시되며, 기기 언어에 맞춰 한국어·일본어·영어를 자동 선택합니다. 직접 바꾼 언어는 다음 실행에도 유지됩니다.
+
+라이선스 요약표에서 메모가 있는 항목은 오른쪽의 **메모보기 ↓** 버튼으로 펼칠 수 있습니다. 사용자 그룹을 우클릭하면 이름을 바꾸거나 삭제할 수 있고, 설정에서 오류 신고·피드백 설문지를 열 수 있습니다.
+
 **위의 설치 파일 다운로드 링크를 이용하세요.** GitHub의 `Code → Download ZIP`이나 `Source code`는 저장소 파일을 받는 기능입니다. 앱 설치에는 아래 EXE 또는 DMG를 선택하세요.
 
 | 운영체제 | 선택할 파일 | 설치 방법 |
@@ -95,5 +99,5 @@ Mac의 앱 내 업데이트 설치는 Apple 서명·공증을 연결한 버전�
 앱 소스는 비공개로 관리하며, 배포 파일에 사용자의 폰트·등록 정보·AI 키를 포함하지 않습니다.</sub>
 </div>
 
-[download-windows]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.0/FontEasySet-Setup-0.2.0-x64.exe
-[download-mac]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.0/FontEasySet-0.2.0-universal.dmg
+[download-windows]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.1/FontEasySet-Setup-0.2.1-x64.exe
+[download-mac]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.1/FontEasySet-0.2.1-universal.dmg

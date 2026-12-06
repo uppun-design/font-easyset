@@ -37,9 +37,9 @@
 
 라이선스 요약표에서 메모가 있는 항목은 오른쪽의 **메모보기 ↓** 버튼으로 펼칠 수 있습니다. 사용자 그룹을 우클릭하면 이름을 바꾸거나 삭제할 수 있고, 설정에서 오류 신고·피드백 설문지를 열 수 있습니다.
 
-0.2.2에서는 Ko-fi 후원 창의 가장자리와 그림자가 잘리지 않도록 여백과 둥근 모서리를 개선했습니다. 사이드바 버튼 위치와 너비는 유지합니다.
+**0.2.3 업데이트**에서는 개인용·기업용 라이선스 필터를 각각 선택할 수 있고, 창이 좁아지면 검색·정렬은 위에, 필터는 아래에 배치합니다. 설정의 **팬그램 스타일 변경**에서 폰트이지셋 문구와 언어별 기본 팬그램을 고를 수 있습니다. 일본어 기본 팬그램은 카드에 짧게, 상세 화면에 전체 문구로 표시합니다.
 
-0.2.2 재빌드에는 실행 직후 최신 버전을 확인하고 구버전이면 업데이트 모달을 표시하는 기능도 포함합니다. **무시하기**를 누르면 재설치 전까지 모달을 숨기며, 설정에서는 언제든 업데이트할 수 있습니다. 기존 0.2.2를 설치했다면 위 링크에서 설치 파일을 다시 받아 설치해 주세요. 버전 번호는 동일하게 유지합니다.
+스크롤 방향으로 다음 5줄을 미리 불러오고 화면에 남아 있는 카드를 재사용해 미리보기 로딩과 스크롤을 개선했습니다. 기존의 업데이트 안내 모달, 시작 가이드와 Ko-fi 후원 기능도 포함합니다. Windows 설치 버전은 설정에서 새 버전을 확인하고 업데이트할 수 있습니다.
 
 **위의 설치 파일 다운로드 링크를 이용하세요.** GitHub의 `Code → Download ZIP`이나 `Source code`는 저장소 파일을 받는 기능입니다. 앱 설치에는 아래 EXE 또는 DMG를 선택하세요.
 
@@ -103,5 +103,5 @@ Mac의 앱 내 업데이트 설치는 Apple 서명·공증을 연결한 버전�
 앱 소스는 비공개로 관리하며, 배포 파일에 사용자의 폰트·등록 정보·AI 키를 포함하지 않습니다.</sub>
 </div>
 
-[download-windows]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.2/FontEasySet-Setup-0.2.2-x64.exe
-[download-mac]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.2/FontEasySet-0.2.2-universal.dmg
+[download-windows]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.3/FontEasySet-Setup-0.2.3-x64.exe
+[download-mac]: https://github.com/uppun-design/font-easyset/releases/download/v0.2.3/FontEasySet-0.2.3-universal.dmg

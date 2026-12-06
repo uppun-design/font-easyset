@@ -7,6 +7,9 @@
 설치부터 미리보기, 라이선스 정리와 백업까지.<br>
 내 컴퓨터의 폰트를 한곳에서 관리하세요.
 
+<img width="1346" height="862" alt="image" src="https://github.com/user-attachments/assets/d81bf23e-73a6-43bb-a303-37bca348b559" />
+
+
 **[Windows 설치 파일 받기 (.exe)][download-windows]**　 |　 **[Mac 설치 파일 받기 (.dmg)][download-mac]**
 
 [최신 릴리스·업데이트 내역](https://github.com/uppun-design/font-easyset/releases/latest) · [문제 제보·기능 제안](https://github.com/uppun-design/font-easyset/issues)
